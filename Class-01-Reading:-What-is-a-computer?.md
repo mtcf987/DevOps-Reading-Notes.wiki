@@ -7,3 +7,6 @@
     * Unfortunately, these chips were equipped with memory and when the chip was activated by the device, whatever information the device gained the chip gathered.
 1. How were investigators able to trace the chips back to the sources?
     * "Since the implanted chips were designed to ping anonymous computers on the internet for further instructions, operatives could hack those computers to identify others who’d been affected," (China's Spy Chip, article; Bloomberg).
+
+China's Spy Chip Reflection
+    * The topic of exploitation discussed within the Bloomberg article, "China's Spy Chip," matters because it brings light to the way hackers work. Can you imagine the research and time spent to engineer a small chip to exploit a system? Hackers have intent and they were able to gain knowledge most US Americans don even know. It is very important to have safeguards in place for such attacks; both hardware was well as software and continue to seek ways to minimize vulnerabilities.
