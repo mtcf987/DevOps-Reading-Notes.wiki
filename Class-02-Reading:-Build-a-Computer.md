@@ -1,3 +1,4 @@
+Knowing how to build a computer matters because it is important to gain experience first-hand with putting a functioning computer together to perform as it should. This module provides instruction to practice gettingmare hands on experience to gain familiarity with computer components connective functions.
 1. Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
     * More cores are good for building a high-performance PC for gaming. If an individual decides to build a basic PC, then it is suggested around six (6) cores would be sufficient. The concept of a higher speed PC is appealing to both gaming and basic PCs. I would say a higher speed is better in either circumstance. 
 1. What details are you looking for when finding a motherboard which fits your processor?
