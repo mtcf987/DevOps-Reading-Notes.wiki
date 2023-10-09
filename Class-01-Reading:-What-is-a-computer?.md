@@ -11,7 +11,7 @@
 China's Spy Chip Reflection
     * The topic of exploitation discussed within the Bloomberg article, "China's Spy Chip," matters because it brings light to the way hackers work. Can you imagine the research and time spent to engineer a small chip to exploit a system? Hackers have intent and they were able to gain knowledge most US Americans don even know. It is very important to have safeguards in place for such attacks; both hardware was well as software and continue to seek ways to minimize vulnerabilities.
 
-# Video Notes: How Computers Work: What Makes a Computer, a Computer?
+## Video Notes: How Computers Work: What Makes a Computer, a Computer?
 Machines that are designed to manipulate information:
 1. Take input
 2. Store information
