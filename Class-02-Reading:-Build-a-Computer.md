@@ -12,5 +12,11 @@ Knowing how to build a computer matters because it is important to gain experien
 1. Think about others with a background similar to yours. How do you explain to them the key parts of a computer, in a way they'd best connect with?
     * The CPU stands for the central processing unit and is often referred to as the brain of the computer. The motherboard is what keeps the various computer components communicating with one another. The RAM or Random Access memory is what is responsible for a computer's performance. The more RAM a PC has, the more space it has to perform. The storage drive sort of speaks for itself; it stores computer data. The power supply is what is needed to transfer electricity from a wall outlet to the PC for distribution. The case is for holding all components as well as keeping them cool enough to function accordingly. The graphics card is what causes you to see images on you computer screen. The cooling system is made up of the case, fans (usually two [2]),  and coolers for various parts and keeps the components inside the case at a functional temperature.
 
-##Things I want to know more about:
+## Video Notes: How to Build a PC:
+1. You can build a decent PC for $1,000.
+2. Upgrading your PC is not as difficult if you have managed to put it together before.
+3. Always be careful not to force items in placed because you can easily damage and have to replace parts; and you may not be able to return the items that was damaged. That would cause your PC build to cost much more depending on the part damaged.
+4. Adding monitors is a simple connection and should be included based on need.
+
+## Things I want to know more about:
 1. There used to be a lot of small computer repair businesses around. Now, most have gone out of business. Is there still a way for people to start a profitable small computer repair business?If I can be honest, I prefer great customer service and Best-Buy no longer has that.
