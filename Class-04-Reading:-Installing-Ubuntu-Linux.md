@@ -9,7 +9,7 @@
 2. The freedom to change the software to suit your needs.
 3. The freedom to share the software with friends and neighbors.
 4. The freedom to share the changes you make.
--Linux revolutionized computing.
--Every three (3) months a new version on Linux is released.
+* Linux revolutionized computing.
+* Every three (3) months a new version on Linux is released.
 
 ## Things I want to know more about
