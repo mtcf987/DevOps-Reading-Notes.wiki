@@ -8,8 +8,7 @@ This is a default environment which helps to locate all one's documents and appl
 4. How do I install software from the command line?
 The link in the article did not direct me to the instructions on how to install the software using the command line so I did a little research and found the following information. Also, I would like to note I am not entirely familiar with some computer languages so my guess is the command line is also a command prompt. Please refer to what I found thus far in reference to how to install software from the command line;(https://www.helpwire.app/blog/install-software-from-cmd/). The aforementioned resource also provides an example on how to install via cmd on multiple remote machines; though such methods are currently beyond my knowledge so early into my cybersecurity journey.
 
-## Video Notes: 
-* The Story of Linux
+## Video Notes: The Story of Linux
 1. The freedom to use the software for any purpose.
 2. The freedom to change the software to suit your needs.
 3. The freedom to share the software with friends and neighbors.
