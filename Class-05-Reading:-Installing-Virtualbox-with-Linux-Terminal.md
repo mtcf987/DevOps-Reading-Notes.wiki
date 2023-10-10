@@ -1,4 +1,5 @@
 ## Why this topic matters
+It is essential to know how to administratively navigate a computer system in order to assist in locating potential issues and diagnosing problems. I recall the "terminal" being referred to a "gateway" years ago and have kept that in mind. When being able to access directories, one can review error in code to better research/look into the issue at hand.
 1. Explain the terms "shell", "terminal", "cli", and "command prompt". Why are these used today, when we have graphical interfaces?
      * A shell can be described as an interface to the operating system being used and can also be referred to as a terminal, command prompt, and a cli. They all reference to the interface of an operating system.
 1. What are the commands to change directories, list the file's contents and rename/move files?
