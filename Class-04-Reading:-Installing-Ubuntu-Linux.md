@@ -1,4 +1,4 @@
-The topic regarding Linux matters because it is a global operating system that is a large part of peoples' lives on a daily basis. A new career seeker heading into the cybersecurity profession will be utilizing a Linux Operating system undoubtedly. 
+## The topic regarding Linux matters because it is a global operating system that is a large part of peoples' lives on a daily basis. A new career seeker heading into the cybersecurity profession will be utilizing a Linux Operating system undoubtedly. 
 1. What is Ubuntu?
 As Juergen Haas discusses Ubuntu in the article, "The Complete Beginner's Guide to Ubuntu Linux," it is referred to as, "...one of the most popular desktop operating systems. The name is meant to acknowledge the project's commitment to the four (4) principles of open-source software development (https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722). 
 2. Why would you choose to install the LTS version over regular Ubuntu releases?
