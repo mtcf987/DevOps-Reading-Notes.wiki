@@ -20,3 +20,4 @@ The link in the article did not direct me to the instructions on how to install 
 * Linux is used every time one surfs the internet, phone, TV, ATM, etc.
 
 ## Things I want to know more about
+* I would like a few more resources in reference to how to utilize the command line/command prompt.
