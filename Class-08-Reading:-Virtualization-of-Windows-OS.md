@@ -1,4 +1,5 @@
 ## Why this topic matters
+Virtualization is a large part of IT work as more than one virtual system is utilized by companies on a daily basis as well as various applications and operating systems in one server. Increased efficiency is a direct correlation of virtualization.
 
 ### What is an IOS file?
 
