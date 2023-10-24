@@ -1,6 +1,6 @@
-#Why this topic matters:
+# Why this topic matters:
 
-##Knowing how to utilize Bash provides the user with an efficient option with more control when needing to perform elected tasks.
+## Knowing how to utilize Bash provides the user with an efficient option with more control when needing to perform elected tasks.
 
 1. What is the primary function of a shell in a computer’s operating system?
 the shell prompt the user for inout and interprets what was input for the OS and sorts the output from the OS. The shell is what needs to be utilized in order to communicate with the OS.
@@ -17,5 +17,5 @@ It is considered scriptable because a user can list in plain-text file can be ru
 1. Bash scripting allows for customization, automation, and efficiency. Discuss methods or practices from your previous work experience or cultural background that aim to achieve similar goals in daily tasks.
 In my previous work experience, I would have to run/save/print/store/disburse financial statements. Instead of processing the financial statements one by one or per client, I would batch them. Once the batch was ready, they would then print/process as I moved on to other tasks. This system saved me a lot of time and I often completed the task days before they were due for disbursement.
 
-##Things I would like to know more about:
+## Things I would like to know more about:
 1. A place to practice more Bash related tasks outside of lab resources.
