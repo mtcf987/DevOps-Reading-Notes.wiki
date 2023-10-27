@@ -1,8 +1,10 @@
 # Why this topic matters
 Utilizing Windows Command Line tools makes it much easier to correspond between programs. Also, there may be times when the Command Line is the only option a developer can use to manage a program/resolve an issue.
 
-### Reading: https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/
-### Optional Reading: https://gcit.enschool.org/ourpages/auto/2017/8/2/56105037/220%20901%20Cheat%20Sheet%202017.pdf
+### Reading: 
+https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/
+### Optional Reading: 
+https://gcit.enschool.org/ourpages/auto/2017/8/2/56105037/220%20901%20Cheat%20Sheet%202017.pdf
 Command Line Tools are listed on pages 6-7.
 
 1. How can you list the files in the current directory using the command prompt?
