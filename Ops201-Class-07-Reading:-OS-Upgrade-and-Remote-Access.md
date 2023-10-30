@@ -25,7 +25,6 @@ It is important to know what versions can be upgraded. Best practice is to consi
 *     Adaptability: PowerShell’s broad library of cmdlets, modules, and APIs provides a wide range of functionality, allowing you to connect with various technologies, including Active Directory, Azure, databases, and more. This versatility makes it a useful tool for various administrative and development activities.
 *     Problem-solving and Reporting: PowerShell provides real-time feedback, error handling, and complete reporting features. It assists in the identification of problems, tracking progress, and monitoring system health, easing troubleshooting and supporting informed decision-making.
      * Resource: (https://www.servertribe.com/powershell-automation-tools/#:~:text=Benefits%20of%20PowerShell%20Automation%20Tool,-Listed%20below%20are&text=Productivity%3A%20PowerShell%20automates%20time%2Dconsuming,productivity%20and%20faster%20job%20completion.)
-
 1. Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?    
      * PowerShell is great as a management tool for files. If files folders are lost/need to be recovered then this can be maintained easily with PowerShell. Applications can easily be installed through PowerShell as well and is able to monitor a systems' compliance settings.
 
