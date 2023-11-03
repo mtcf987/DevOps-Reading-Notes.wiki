@@ -4,6 +4,10 @@ All business need to be capable of quick recovery of data if/when it becomes com
 ### Reading(s):
 1. https://www.ninjaone.com/blog/what-is-backup-and-disaster-recovery-and-why-do-you-need-it/
 1. https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html
+### Additional Reading(s):
+1. https://www.ibm.com/topics/backup-and-restore
+1. https://www.sciencedirect.com/science/article/abs/pii/S0895611104001119
+1. https://www.langmeier-software.com/en/seiten/langmeier-backup-faq/was-ist-der-unterschied-zwischen-datei-backup-und-imaging-backup
 
 ## Questions and Responses:
 1. What is Backup and Disaster Recovery (BDR), and why is it essential for businesses?
