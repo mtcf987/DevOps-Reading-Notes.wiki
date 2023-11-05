@@ -1,4 +1,5 @@
 # Why this topic matters:
+To help prevent technology from failing, a system of virtualization like, cloud computing, can help. When a system is compromised, not all of it may need to be replaced. This level of virtualization prevents systems from being exposed to viruses, bugs, and crashes when additional software is implemented.
 ### Assigned Reading(s):
 1. https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/
 ### Assigned Video(s):
