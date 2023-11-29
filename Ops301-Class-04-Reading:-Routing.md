@@ -22,6 +22,6 @@
 > 2. _Allow Virtual Machines_: The virtual network adapter can capture and receive traffic for machines on the host which enables the VMs to communicate with each other.
 > 3. Allow All: This speaks for itself as the adapter is now allowed to capture and receive all traffic on the network connected to the host machine. This option is best utilized when a professional needs to analyze all interactions with and outside of the VM though possibly pertaining to it.
 * What is Port Forwarding?
-> 4. I believe I mentioned in my last reading notes 'post forwarding' was something I wanted to learn more about. I am glad we are touching on this topic. This is a method which redirects identified requests from an address and port configuration used in association with firewalls and routers, especially. 
+> I believe I mentioned in my last reading notes 'post forwarding' was something I wanted to learn more about. I am glad we are touching on this topic. This is a method which redirects identified requests from an address and port configuration used in association with firewalls and routers, especially. 
 
 ## Things I would like to know more about:
