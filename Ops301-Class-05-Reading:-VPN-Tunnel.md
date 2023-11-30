@@ -17,9 +17,9 @@
 3. What are some popular reasons for using a VPN?
 * Security and encryption are two great reasons why VPNs are used. VPNs help against ISP tracking, promotes anonymous browsing, provides security for remote connections, and secure file sharing.
 4. Explain the difference between the ***three (3) types of VPNs***.
-> * Remote Access: Provides a layer of security to private networks for users externally (no matter the individual's physical location).
-> * Site-to-Site: As mentioned before, this provides a secure and encrypted network of connections.
-> * Intranet & Extranet VPNs: For *intranet-based* VPNs, remote access is for those within the 'company' only. For *extranet-based* VPNs, company partners, clients, and the like are accommodated.
+> * ***Remote Access***: Provides a layer of security to private networks for users externally (no matter the individual's physical location).
+> * ***Site-to-Site***: As mentioned before, this provides a secure and encrypted network of connections.
+> * ***Intranet & Extranet VPNs***: For *intranet-based* VPNs, remote access is for those within the 'company' only. For *extranet-based* VPNs, company partners, clients, and the like are accommodated.
 ## Things I would like to know more about:
 * Double VPNs
 * Split Tunneling
