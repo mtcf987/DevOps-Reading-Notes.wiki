@@ -1,4 +1,5 @@
 ## Why this topic matters:
+* Web Server Deployment affects web applications in the following ways; performance, security, and a user's experience along with organizations possibly needing to consider regulations concerning use. The internet would not be as advanced as it is today without any of the aforementioned aspects.
 ## Assigned Material:
 1. https://www.nginx.com/resources/glossary/nginx/
 1. https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-architectures-n10-008/
