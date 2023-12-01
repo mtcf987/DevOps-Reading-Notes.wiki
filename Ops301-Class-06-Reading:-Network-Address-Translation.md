@@ -23,6 +23,6 @@ The Network Address Translation has three main benefits; enhanced network perfor
 * What disadvantage does using NAT pose for routers?
 > Troubleshooting can become more complex as translations via the NAT can skew the possible location of issues that arise. Applications may not be compatible which may make them difficult to use or be unable to use. The end-to-end connectivity within the internet is not longer available when NAT is implemented because devices are hidden from public IPs.
 ## Things I would like to know more about:
-> CGNAT
-> Loopbacks
-> Port Address Translation (PAT)
+* > CGNAT
+* > Loopbacks
+* > Port Address Translation (PAT)
