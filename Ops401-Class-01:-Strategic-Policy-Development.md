@@ -14,6 +14,7 @@ https://www.youtube.com/watch?v=FrzpyLZYKxo&ab_channel=ProfessorMesser
 My company would need to understand the pros of SOC2 Compliance and the reasons why it would be necessary. SOC2 compliance helps to mitigate risk and best of all a company can further earn trust from clients. When I know SOC2 would definitely need to be considered/strongly recommended in the banking industry.
 
 2. What are the five SOC2 Trust Principles?
+
 * Security
 * Privacy
 * Availability
