@@ -8,9 +8,15 @@ https://www.youtube.com/watch?v=FrzpyLZYKxo&ab_channel=ProfessorMesser
 
 # Questions and Answers:
 1. How would you convince your future company to pursue SOC2 compliance?
+My company would need to understand the pros of SOC2 Compliance and the reasons why it would be necessary. SOC2 compliance helps to mitigate risk and best of all a company can further earn trust from clients. When I know SOC2 would definitely need to be considered/strongly recommended in the banking industry.
 
 1. What are the five SOC2 Trust Principles?
+* Security
+* Privacy
+* Availability
+* Processing Integrity
+* Confidentiality
 
-1. How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
+2. How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
 ## Things I would like to know more about
