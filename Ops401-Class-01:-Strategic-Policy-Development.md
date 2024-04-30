@@ -19,4 +19,10 @@ My company would need to understand the pros of SOC2 Compliance and the reasons 
 
 2. How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
+1st Level: *Security* is the foundation needed to establish the best start to a building.
+2nd Level: *Availability* is like the wiring and plumbing within the building to ensure connectivity and proper functioning.
+3rd Level: *Confidentiality* would be like an alarm system or surveillance to ensure the building as an asset is secure and monitored; keeping secrets secret.
+
 ## Things I would like to know more about
+* How to practice more policy writing and editing.
+* GRC
